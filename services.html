@@ -44,9 +44,9 @@
 
                     <div class="collapse navbar-collapse" id="mainNav">
                         <ul class="navbar-nav ms-auto">
-                            <li class="nav-item"><a class="nav-link" aria-current="page" href="index.html">Home</a></li>
-                            <li class="nav-item"><a class="nav-link active" href="services.html"
-                                    aria-current="page">Services</a></li>
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link active" aria-current="page"
+                                    href="services.html">Services</a></li>
                             <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
                             <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
                             <li class="nav-item"><a class="nav-link" href="faq.html">FAQ &amp; Tips</a></li>
@@ -62,16 +62,16 @@
             <div class="container-fluid">
                 <div class="row">
                     <div class="col-md-8 col-lg-6 col-xl-5">
-                        <h1 class="display">
-                            test
-                        </h1>
+                        <h1 style="font-size:6em; font-weight: 900; color: var(--orange);">CONTACT US</h1>
+                        <p class="fs-5 mt-3">
+                            Tell us what your roof needs and we'll get back to you to confirm the details and schedule a
+                            visit.
+                        </p>
                     </div>
 
                     <div class="col-md-4 col-lg-6 col-xl-7">
-
-
                         <!-- 1st Row - 3 Col-->
-                        <div class="row g-3 services-form">
+                        <div class="row g-3 services-form shadow ">
                             <div class="col-md-4">
                                 <h6 style="font-weight: 500; color: var(--navy);">Enter Your Name</h6>
                                 <div class="form-floating text-dark">
@@ -97,7 +97,6 @@
                                 </div>
                             </div>
 
-
                             <!-- 2nd Row - 2 Col -->
                             <div class="col-md-6">
                                 <h6 style="font-weight: 500; color: var(--navy);">Select Service</h6>
@@ -118,16 +117,15 @@
                             <div class="col-md-6">
                                 <h6 style="font-weight: 500; color: var(--navy);">Select Property Type</h6>
                                 <div class="form-floating">
-                                    <select class="form-select rounded-0" id="f-service2" aria-label="Property Type">
+                                    <select class="form-select rounded-0" id="f-property" aria-label="Property Type">
                                         <option selected>House</option>
                                         <option value="1">Townhouse</option>
                                         <option value="2">Apartment</option>
                                         <option value="3">Commercial Building</option>
                                         <option value="4">Warehouse / Industrial</option>
                                         <option value="5">School / Church</option>
-                                        <option value="6">Roof Cleaning</option>
                                     </select>
-                                    <label for="f-service2">Property Type</label>
+                                    <label for="f-property">Property Type</label>
                                 </div>
                             </div>
 
@@ -135,31 +133,31 @@
                             <div class="col-md-4">
                                 <h6 style="font-weight: 500; color: var(--navy);">Address</h6>
                                 <div class="form-floating text-dark">
-                                    <input type="text" class="form-control rounded-0" id="f-extra2"
+                                    <input type="text" class="form-control rounded-0" id="f-address"
                                         placeholder="Address">
-                                    <label for="f-extra2">Address</label>
+                                    <label for="f-address">Address</label>
                                 </div>
                             </div>
 
                             <div class="col-md-4">
                                 <h6 style="font-weight: 500; color: var(--navy);">Preferred date</h6>
                                 <div class="form-floating text-dark">
-                                    <input type="date" class="form-control rounded-0" id="f-extra3"
+                                    <input type="date" class="form-control rounded-0" id="f-date"
                                         placeholder="Preferred date">
-                                    <label for="f-extra3">Preferred date</label>
+                                    <label for="f-date">Preferred date</label>
                                 </div>
                             </div>
 
                             <div class="col-md-4">
                                 <h6 style="font-weight: 500; color: var(--navy);">How urgent is it</h6>
                                 <div class="form-floating">
-                                    <select class="form-select rounded-0" id="f-service2" aria-label="How Urgent is it">
+                                    <select class="form-select rounded-0" id="f-urgency" aria-label="How urgent is it">
                                         <option selected>Emergency</option>
                                         <option value="1">Within a week</option>
                                         <option value="2">Within a month</option>
                                         <option value="3">Flexible / just planning</option>
                                     </select>
-                                    <label for="f-service2">How Urgent is it</label>
+                                    <label for="f-urgency">How Urgent is it</label>
                                 </div>
                             </div>
 
@@ -174,7 +172,6 @@
                                             stroke-linejoin="round" stroke-width="2"
                                             d="M10.554 6.24L7.171 2.335c-.39-.45-1.105-.448-1.558.006L2.831 5.128c-.828.829-1.065 2.06-.586 3.047a29.2 29.2 0 0 0 13.561 13.58c.986.479 2.216.242 3.044-.587l2.808-2.813c.455-.455.456-1.174.002-1.564l-3.92-3.365c-.41-.352-1.047-.306-1.458.106l-1.364 1.366a.46.46 0 0 1-.553.088a14.56 14.56 0 0 1-5.36-5.367a.46.46 0 0 1 .088-.554l1.36-1.361c.412-.414.457-1.054.101-1.465" />
                                     </svg>
-
                                 </button>
                             </div>
                         </div>
@@ -182,8 +179,92 @@
                 </div>
             </div>
         </main>
-
-        <script src="dist/js/bootstrap.bundle.min.js"></script>
     </div>
+    <!-- ===================== END HERO ===================== -->
+
+
+    <!-- ===================== NEW SECTION: OUR SERVICES ===================== -->
+    <section class="services-section" aria-labelledby="services-section-title">
+        <div class="container-xl px-4 px-md-5">
+            <h2 id="services-section-title" class="h1 text-center" style="font-weight: 800; color: var(--navy);">
+                Our Services
+            </h2>
+            <p class="text-center mb-5" style="color: #686868;">
+                From small fixes to full replacements, we keep your roof strong.
+            </p>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow h-100 rounded-0 services-card">
+                        <div class="card-body text-center">
+                            <figure class="figure">
+                                <img src="src/images/services-roof-repair.jpg" class="figure-img img-fluid rounded-0" alt="...">
+                            </figure>
+                            <h3 class="h4" style="font-weight: 600; color: var(--navy);">Roof Repair</h3>
+                            <p style="color: #686868;">Fast, durable fixes for damaged, cracked, or missing roofing.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow h-100 rounded-0 services-card">
+                        <div class="card-body text-center">
+                            <figure class="figure">
+                                <img src="src/images/services-roof-replacement.jpg" class="figure-img img-fluid rounded-0" alt="...">
+                            </figure>
+                            <h3 class="h4" style="font-weight: 600; color: var(--navy);">Roof Replacement</h3>
+                            <p style="color: #686868;">Complete re-roofing with quality materials and a warranty.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow h-100 rounded-0 services-card">
+                        <div class="card-body text-center">
+                            <figure class="figure">
+                                <img src="src/images/services-roof-leak-repair.jpg" class="figure-img img-fluid rounded-0" alt="...">
+                            </figure>
+                            <h3 class="h4" style="font-weight: 600; color: var(--navy);">Roof Leak Repair</h3>
+                            <p style="color: #686868;">We trace the source of leaks and seal them properly.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow h-100 rounded-0 services-card">
+                        <div class="card-body text-center">
+                            <figure class="figure">
+                                <img src="src/images/services-roof-inspection.jpg" class="figure-img img-fluid rounded-0" alt="...">
+                            </figure>
+                            <h3 class="h4" style="font-weight: 600; color: var(--navy);">Roof Inspection</h3>
+                            <p style="color: #686868;">Thorough checks to catch problems before they get costly.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow h-100 rounded-0 services-card">
+                        <div class="card-body text-center">
+                            <figure class="figure">
+                                <img src="src/images/services-gutter-cleaning.jpg" class="figure-img img-fluid rounded-0" alt="...">
+                            </figure>
+                            <h3 class="h4" style="font-weight: 600; color: var(--navy);">Gutter Cleaning</h3>
+                            <p style="color: #686868;">Clear gutters so water drains away from your roof and walls.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow h-100 rounded-0 services-card">
+                        <div class="card-body text-center">
+                            <figure class="figure">
+                                <img src="src/images/services-roof-maintenance.jpg" class="figure-img img-fluid rounded-0" alt="...">
+                            </figure>
+                            <h3 class="h4" style="font-weight: 600; color: var(--navy);">Roof Maintenance</h3>
+                            <p style="color: #686868;">Regular upkeep that extends the life of your roof.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
