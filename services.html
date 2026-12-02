@@ -14,10 +14,10 @@
 
 <body>
     <!-- ===================== HERO ===================== -->
-    <div class="hero">
+    <div class="hero hero--services">
 
         <!-- 1) BACKGROUND IMAGE -->
-        <img class="hero__img" src="src/images/services-background-image.jpg" alt="" fetchpriority="high">
+        <img class="services__img" src="src/images/services-background-image.jpg" alt="" fetchpriority="high">
 
         <!-- 2) BLACK COVER -->
         <div class="hero__overlay"></div>
@@ -60,36 +60,40 @@
         <!-- 4) HERO TEXT -->
         <main class="hero__content container-fluid px-4 px-md-5">
             <div class="container-fluid">
-                <div class="row">
-                    <div class="col-md-8 col-lg-6 col-xl-5 justify-content-center align-self-center text-center text-md-start">
-                        <h1 style="font-size:6em; font-weight: 900; color: var(--orange);">CONTACT US</h1>
+                <div class="row align-items-center gy-4 gx-xl-5">
+
+                    <!-- Text -->
+                    <div class="col-12 col-lg-5 text-center text-lg-start">
+                        <h1 class="display-1 " style="font-weight: 900; color: var(--orange);" >SERVICES</h1>
                         <p class="fs-5 mt-3">
                             Tell us what your roof needs and we'll get back to you to confirm the details and schedule a
                             visit.
                         </p>
                     </div>
 
-                    <div class="col-md-4 col-lg-6 col-xl-7">
-                        <!-- 1st Row - 3 Col-->
-                        <div class="row g-3 services-form shadow ">
-                            <div class="col-md-4">
-                                <h6 style="font-weight: 500; color: var(--navy);">Enter Your Name</h6>
+                    <!-- Form -->
+                    <div class="col-12 col-lg-7">
+                        <div class="row g-3 gy-4 services-form shadow">
+
+                            <!-- Row 1 -->
+                            <div class="col-12 col-sm-6 col-xl-4">
+                                <h6 class="field-title text-dark">Enter Your Name</h6>
                                 <div class="form-floating text-dark">
                                     <input type="text" class="form-control rounded-0" id="f-name" placeholder="Name">
                                     <label for="f-name">Name</label>
                                 </div>
                             </div>
 
-                            <div class="col-md-4">
-                                <h6 style="font-weight: 500; color: var(--navy);">Enter Your Phone Number</h6>
+                            <div class="col-12 col-sm-6 col-xl-4">
+                                <h6 class="field-title text-dark">Enter Your Phone Number</h6>
                                 <div class="form-floating text-dark">
                                     <input type="tel" class="form-control rounded-0" id="f-phone" placeholder="Phone">
                                     <label for="f-phone">Phone</label>
                                 </div>
                             </div>
 
-                            <div class="col-md-4">
-                                <h6 style="font-weight: 500; color: var(--navy);">Enter Your Email Address</h6>
+                            <div class="col-12 col-xl-4">
+                                <h6 class="field-title text-dark">Enter Your Email Address</h6>
                                 <div class="form-floating text-dark">
                                     <input type="email" class="form-control rounded-0" id="f-email"
                                         placeholder="Email address">
@@ -97,9 +101,9 @@
                                 </div>
                             </div>
 
-                            <!-- 2nd Row - 2 Col -->
-                            <div class="col-md-6">
-                                <h6 style="font-weight: 500; color: var(--navy);">Select Service</h6>
+                            <!-- Row 2 -->
+                            <div class="col-12 col-sm-6">
+                                <h6 class="field-title text-dark">Select Service</h6>
                                 <div class="form-floating">
                                     <select class="form-select rounded-0" id="f-service" aria-label="Services needed">
                                         <option selected>Roof Repair</option>
@@ -114,8 +118,8 @@
                                 </div>
                             </div>
 
-                            <div class="col-md-6">
-                                <h6 style="font-weight: 500; color: var(--navy);">Select Property Type</h6>
+                            <div class="col-12 col-sm-6">
+                                <h6 class="field-title text-dark">Select Property Type</h6>
                                 <div class="form-floating">
                                     <select class="form-select rounded-0" id="f-property" aria-label="Property Type">
                                         <option selected>House</option>
@@ -129,9 +133,9 @@
                                 </div>
                             </div>
 
-                            <!-- 3rd Row - 3 Col-->
-                            <div class="col-md-4">
-                                <h6 style="font-weight: 500; color: var(--navy);">Address</h6>
+                            <!-- Row 3 -->
+                            <div class="col-12 col-xl-4">
+                                <h6 class="field-title text-dark">Address</h6>
                                 <div class="form-floating text-dark">
                                     <input type="text" class="form-control rounded-0" id="f-address"
                                         placeholder="Address">
@@ -139,8 +143,8 @@
                                 </div>
                             </div>
 
-                            <div class="col-md-4">
-                                <h6 style="font-weight: 500; color: var(--navy);">Preferred date</h6>
+                            <div class="col-12 col-sm-6 col-xl-4">
+                                <h6 class="field-title text-dark">Preferred date</h6>
                                 <div class="form-floating text-dark">
                                     <input type="date" class="form-control rounded-0" id="f-date"
                                         placeholder="Preferred date">
@@ -148,8 +152,8 @@
                                 </div>
                             </div>
 
-                            <div class="col-md-4">
-                                <h6 style="font-weight: 500; color: var(--navy);">How urgent is it</h6>
+                            <div class="col-12 col-sm-6 col-xl-4">
+                                <h6 class="field-title text-dark">How urgent is it</h6>
                                 <div class="form-floating">
                                     <select class="form-select rounded-0" id="f-urgency" aria-label="How urgent is it">
                                         <option selected>Emergency</option>
@@ -161,8 +165,8 @@
                                 </div>
                             </div>
 
-                            <!-- Button -->
-                            <div class="col-12 d-flex justify-content-end">
+                            <!-- Button: full width on phones, right-aligned on larger screens -->
+                            <div class="col-12 d-grid d-sm-flex justify-content-sm-end">
                                 <button class="btn btn-lg btn-contact-us-now rounded-0" type="button">
                                     Contact Us Now
                                     <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
@@ -174,6 +178,7 @@
                                     </svg>
                                 </button>
                             </div>
+
                         </div>
                     </div>
                 </div>
@@ -198,7 +203,8 @@
                     <div class="card shadow h-100 rounded-0 services-card">
                         <div class="card-body text-center">
                             <figure class="figure">
-                                <img src="src/images/services-roof-repair.jpg" class="figure-img img-fluid rounded-0" alt="...">
+                                <img src="src/images/services-roof-repair.jpg" class="figure-img img-fluid rounded-0"
+                                    alt="...">
                             </figure>
                             <h3 class="h4" style="font-weight: 600; color: var(--navy);">Roof Repair</h3>
                             <p style="color: #686868;">Fast, durable fixes for damaged, cracked, or missing roofing.</p>
@@ -209,7 +215,8 @@
                     <div class="card shadow h-100 rounded-0 services-card">
                         <div class="card-body text-center">
                             <figure class="figure">
-                                <img src="src/images/services-roof-replacement.jpg" class="figure-img img-fluid rounded-0" alt="...">
+                                <img src="src/images/services-roof-replacement.jpg"
+                                    class="figure-img img-fluid rounded-0" alt="...">
                             </figure>
                             <h3 class="h4" style="font-weight: 600; color: var(--navy);">Roof Replacement</h3>
                             <p style="color: #686868;">Complete re-roofing with quality materials and a warranty.</p>
@@ -220,7 +227,8 @@
                     <div class="card shadow h-100 rounded-0 services-card">
                         <div class="card-body text-center">
                             <figure class="figure">
-                                <img src="src/images/services-roof-leak-repair.jpg" class="figure-img img-fluid rounded-0" alt="...">
+                                <img src="src/images/services-roof-leak-repair.jpg"
+                                    class="figure-img img-fluid rounded-0" alt="...">
                             </figure>
                             <h3 class="h4" style="font-weight: 600; color: var(--navy);">Roof Leak Repair</h3>
                             <p style="color: #686868;">We trace the source of leaks and seal them properly.</p>
@@ -231,7 +239,8 @@
                     <div class="card shadow h-100 rounded-0 services-card">
                         <div class="card-body text-center">
                             <figure class="figure">
-                                <img src="src/images/services-roof-inspection.jpg" class="figure-img img-fluid rounded-0" alt="...">
+                                <img src="src/images/services-roof-inspection.jpg"
+                                    class="figure-img img-fluid rounded-0" alt="...">
                             </figure>
                             <h3 class="h4" style="font-weight: 600; color: var(--navy);">Roof Inspection</h3>
                             <p style="color: #686868;">Thorough checks to catch problems before they get costly.</p>
@@ -242,7 +251,8 @@
                     <div class="card shadow h-100 rounded-0 services-card">
                         <div class="card-body text-center">
                             <figure class="figure">
-                                <img src="src/images/services-gutter-cleaning.jpg" class="figure-img img-fluid rounded-0" alt="...">
+                                <img src="src/images/services-gutter-cleaning.jpg"
+                                    class="figure-img img-fluid rounded-0" alt="...">
                             </figure>
                             <h3 class="h4" style="font-weight: 600; color: var(--navy);">Gutter Cleaning</h3>
                             <p style="color: #686868;">Clear gutters so water drains away from your roof and walls.</p>
@@ -253,7 +263,8 @@
                     <div class="card shadow h-100 rounded-0 services-card">
                         <div class="card-body text-center">
                             <figure class="figure">
-                                <img src="src/images/services-roof-maintenance.jpg" class="figure-img img-fluid rounded-0" alt="...">
+                                <img src="src/images/services-roof-maintenance.jpg"
+                                    class="figure-img img-fluid rounded-0" alt="...">
                             </figure>
                             <h3 class="h4" style="font-weight: 600; color: var(--navy);">Roof Maintenance</h3>
                             <p style="color: #686868;">Regular upkeep that extends the life of your roof.</p>
@@ -267,61 +278,61 @@
 
 
     <!-- ===================== FOOTER ===================== -->
-  <footer class="site-footer">
-    <div class="container-fluid px-4 px-md-5">
-      <div class="row gy-4 py-5">
+    <footer class="site-footer">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row gy-4 py-5">
 
-        <!-- Brand + short description -->
-        <div class="col-12 col-md-5 col-lg-4">
-          <a href="index.html" class="brand" aria-label="Straturoof home">
-            <svg class="brand__icon" viewBox="0 0 72 48" aria-hidden="true">
-              <path d="M4 44 L36 10 L68 44" />
-              <path d="M48 22 V8 H60 V35" />
-            </svg>
-            <span class="brand__text">STRATUROOF</span>
-          </a>
-          <p class="footer-blurb">Professional roof repair and protection you can trust.</p>
+                <!-- Brand + short description -->
+                <div class="col-12 col-md-5 col-lg-4">
+                    <a href="index.html" class="brand" aria-label="Straturoof home">
+                        <svg class="brand__icon" viewBox="0 0 72 48" aria-hidden="true">
+                            <path d="M4 44 L36 10 L68 44" />
+                            <path d="M48 22 V8 H60 V35" />
+                        </svg>
+                        <span class="brand__text">STRATUROOF</span>
+                    </a>
+                    <p class="footer-blurb">Professional roof repair and protection you can trust.</p>
+                </div>
+
+                <!-- Quick links -->
+                <div class="col-6 col-md-3 col-lg-2 offset-lg-2">
+                    <h2 class="footer-heading">Quick links</h2>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="#">Projects</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">FAQ &amp; Tips</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact  -->
+                <div class="col-6 col-md-4 col-lg-4">
+                    <h2 class="footer-heading">Contact us</h2>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="tel:+630000000000">+63 000 000 0000</a></li>
+                        <li><a href="mailto:info@straturoof.com">edselrapha@gmail.com</a></li>
+                        <li>Street address, City, Province</li>
+                        <li>Mon&ndash;Sat, 8:00 AM &ndash; 5:00 PM</li>
+                    </ul>
+                </div>
+
+            </div>
         </div>
 
-        <!-- Quick links -->
-        <div class="col-6 col-md-3 col-lg-2 offset-lg-2">
-          <h2 class="footer-heading">Quick links</h2>
-          <ul class="list-unstyled footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="#">Projects</a></li>
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">FAQ &amp; Tips</a></li>
-            <li><a href="#">Contact</a></li>
-          </ul>
+        <!-- Bottom bar -->
+        <div class="footer-bottom">
+            <div class="container-fluid px-4 px-md-5 d-flex flex-column flex-md-row justify-content-between gap-2">
+                <span>&copy; 2026 Edsel Rapha L. Saplagio. All rights reserved.</span>
+                <span>
+                    <a href="#">Privacy Policy</a>
+                    <span class="mx-2" aria-hidden="true">|</span>
+                    <a href="#">Terms of Service</a>
+                </span>
+            </div>
         </div>
-
-        <!-- Contact  -->
-        <div class="col-6 col-md-4 col-lg-4">
-          <h2 class="footer-heading">Contact us</h2>
-          <ul class="list-unstyled footer-links">
-            <li><a href="tel:+630000000000">+63 000 000 0000</a></li>
-            <li><a href="mailto:info@straturoof.com">edselrapha@gmail.com</a></li>
-            <li>Street address, City, Province</li>
-            <li>Mon&ndash;Sat, 8:00 AM &ndash; 5:00 PM</li>
-          </ul>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- Bottom bar -->
-    <div class="footer-bottom">
-      <div class="container-fluid px-4 px-md-5 d-flex flex-column flex-md-row justify-content-between gap-2">
-        <span>&copy; 2026 Edsel Rapha L. Saplagio. All rights reserved.</span>
-        <span>
-          <a href="#">Privacy Policy</a>
-          <span class="mx-2" aria-hidden="true">|</span>
-          <a href="#">Terms of Service</a>
-        </span>
-      </div>
-    </div>
-  </footer>
+    </footer>
 
     <script src="dist/js/bootstrap.bundle.min.js"></script>
 </body>
