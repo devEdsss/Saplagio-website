@@ -383,55 +383,6 @@ body {
 }
 
 
-/* ===================== FOOTER ===================== */
-.site-footer {
-    background: var(--navy);
-    color: rgba(255, 255, 255, 0.8);
-    border-top: 4px solid var(--orange);
-}
-
-.footer-blurb {
-    max-width: 22rem;
-    margin: 0;
-    line-height: 1.6;
-}
-
-.footer-heading {
-    margin-bottom: 1rem;
-    font-size: 1rem;
-    font-weight: 700;
-    color: #fff;
-}
-
-.footer-links li {
-    margin-bottom: 0.6rem;
-}
-
-.footer-links a,
-.footer-bottom a {
-    color: rgba(255, 255, 255, 0.8);
-    text-decoration: none;
-}
-
-.footer-links a:hover,
-.footer-bottom a:hover {
-    color: var(--orange);
-    text-decoration: underline;
-}
-
-.footer-links a:focus-visible,
-.footer-bottom a:focus-visible {
-    outline: 2px solid #fff;
-    outline-offset: 3px;
-}
-
-.footer-bottom {
-    padding-block: 1.25rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
-    font-size: 0.875rem;
-}
-
-
 
 
 
@@ -500,6 +451,17 @@ input[type="tel"]:focus,
 }
 
 
+
+
+
+
+
+
+
+
+
+
+
 /* ===================== PROJECTS PAGE ===================== */
 
 .hero--projects {
@@ -556,7 +518,7 @@ input[type="tel"]:focus,
     display: flex;
     align-items: center;
     gap: 1rem;
-    color: var(--orange);
+    color: var(--navy);
 }
 
 .section-heading::before,
@@ -577,10 +539,108 @@ input[type="tel"]:focus,
     letter-spacing: 1px;
     text-transform: uppercase;
     color: #fff;
-    background: var(--orange);
+    background: linear-gradient(135deg, #FF9A3C 0%, var(--orange) 50%, #E04E00 100%);
 }
 
 .project-title {
     color: var(--orange);
 }
+
+
+.project-details li {
+    padding: 0.6rem 0 0.6rem 1rem;
+    border-left: 4px solid var(--orange);
+    margin-bottom: 0.5rem;
+    background: #f8f9fa;
+    color: var(--navy);
+}
+
+
+.btn-project-contact-us-now {
+    color: white;
+    background-color: var(--orange);
+    transition: all 0.4s ease-in-out;
+    border: 0px solid var(--orange);
+    border-radius: 0px;
+    padding: 0.75rem 1.5rem;
+}
+
+.btn-project-contact-us-now:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===================== FOOTER ===================== */
+.site-footer {
+    background: var(--navy);
+    color: rgba(255, 255, 255, 0.8);
+    border-top: 4px solid var(--orange);
+}
+
+.footer-blurb {
+    max-width: 22rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.footer-heading {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.footer-links li {
+    margin-bottom: 0.6rem;
+}
+
+.footer-links a,
+.footer-bottom a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+}
+
+.footer-links a:hover,
+.footer-bottom a:hover {
+    color: var(--orange);
+    text-decoration: underline;
+}
+
+.footer-links a:focus-visible,
+.footer-bottom a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+.footer-bottom {
+    padding-block: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 0.875rem;
+}
+
 
