@@ -14,10 +14,10 @@
 
 <body>
     <!-- ===================== HERO ===================== -->
-    <div class="hero">
+    <div class="hero hero--projects">
 
         <!-- 1) BACKGROUND IMAGE -->
-        <img class="hero__img" src="src/images/projects-background-image.jpg" alt="">
+        <img class="project__img" src="src/images/projects-background-image.jpg" alt="">
 
         <!-- 2) BLACK COVER -->
         <div class="hero__overlay"></div>
@@ -57,7 +57,7 @@
             </nav>
         </header>
 
-
+        <!-- ===================== HERO CONTENT ===================== -->
         <main class="hero__content container-fluid px-4 px-md-5">
             <div class="container-fluid">
                 <div
@@ -71,8 +71,9 @@
         </main>
     </div>
 
+    <!-- ===================== PROJECTS INFO CARDS ===================== -->
     <div class="container projects-container d-none d-lg-block">
-        <div class="row projects-info">
+        <div class="row ">
             <!-- Card 1 -->
             <div class="col-lg-3 p-5 text-center">
                 <div class="row">
@@ -147,9 +148,47 @@
                     </div>
                 </div>
             </div>
-
         </div>
     </div>
+
+
+    <section class="container-fluid projects-info p-4 p-lg-5">
+        <div class="col-sm-12 text-center mb-4 mb-lg-5">
+            <h1 class="section-heading display-5 fw-bold lh-1">Project Video</h1>
+        </div>
+
+        <div class="row align-items-start g-4">
+            <!-- Video -->
+            <div class="col-lg-6">
+                <div class="video-card">
+                    <div class="ratio ratio-16x9">
+                        <video controls preload="metadata">
+                            <source src="src/videos/Roofing_Video_2.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Text (top-aligned) -->
+            <div class="container col-lg-6">
+                <div class="col-lg-12 text-start align-self-start">
+                    <span class="project-tag">Featured Project</span>
+                    <h2 class="project-title display-6 fw-bold lh-1 mt-2">Roofing Project</h2>
+                    <p class="text-muted mt-3">
+                        Watch how our team completed this roofing project from start to finish, with quality materials,
+                        careful workmanship, and a clean, lasting result.
+                    </p>
+                </div>
+                <div class="col-lg-12 text-start align-self-start">
+                    <p class="text-muted mt-3">
+                        Watch how our team completed this roofing project from start to finish, with quality materials,
+                        careful workmanship, and a clean, lasting result.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
 
 
     <script src="dist/js/bootstrap.bundle.min.js"></script>
