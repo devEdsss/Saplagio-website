@@ -41,6 +41,8 @@ body {
     background: var(--navy);   /* shows while the image loads */
 }
 
+
+
 .hero__img {
     position: absolute;
     inset: 0;
@@ -50,11 +52,28 @@ body {
     object-position: var(--hero-focus);
 }
 
+
 .hero__overlay {
     position: absolute;
     inset: 0;
     background: #000;
     opacity: var(--overlay-opacity);
+}
+
+.projects_hero__img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.projects_hero__overlay {
+    position: absolute;
+    inset: 0;
+    background: #000 ;
+    opacity: var(--overlay-opacity);
+
 }
 
 /* keep nav + text above the image and cover */
