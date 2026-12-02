@@ -42,7 +42,6 @@ body {
 }
 
 
-
 .hero__img {
     position: absolute;
     inset: 0;
@@ -60,22 +59,7 @@ body {
     opacity: var(--overlay-opacity);
 }
 
-.projects_hero__img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.projects_hero__overlay {
-    position: absolute;
-    inset: 0;
-    background: #000 ;
-    opacity: var(--overlay-opacity);
-
-}
-
+    
 /* keep nav + text above the image and cover */
 .site-nav,
 .hero__content {
