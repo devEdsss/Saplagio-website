@@ -59,13 +59,14 @@ body {
     opacity: var(--overlay-opacity);
 }
 
-    
+
 /* keep nav + text above the image and cover */
 .site-nav,
 .hero__content {
     position: relative;
     z-index: 1;
 }
+
 
 /* ===================== NAV ===================== */
 .site-nav {
@@ -497,4 +498,25 @@ input[type="tel"]:focus,
     0 0  0 2px rgb(190, 190, 190),
     0.3em 0.3em 1em rgba(0,0,0,0.3);
 }
+
+
+/* ===================== PROJECTS PAGE ===================== */
+
+
+
+.projects-container {
+    
+    background: linear-gradient(135deg, var(--navy) 0%, #21262c 100%);
+    color: #fff;
+    position: relative;
+    z-index: 2;
+    margin-top: -7rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.projects-info {
+
+    
+}
+
 
