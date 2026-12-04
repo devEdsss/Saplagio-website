@@ -592,9 +592,7 @@ input[type="tel"]:focus,
     text-shadow: 0 0 5px var(--black);
 }
 
-div {
-    border: red 1px solid;
-}
+
 
 .project-gallery-buttons {
     border: 1px solid;
@@ -609,15 +607,53 @@ div {
 }
 
 .project-gallery-buttons:hover,
-.project-gallery-buttons:focus,
 .project-gallery-buttons.active {
     background: var(--orange);
-    color: var(--navy);
+    color: white;
+}
+
+@media (min-width: 992px) {
+    .btn.project-gallery-buttons {
+        padding: 1rem 1.25rem;
+    }
 }
 
 
+.gallery-grid {
+    padding: 0 1rem;
+}
 
+@media (min-width: 768px) {
+    .gallery-grid {
+        padding: 0 3rem;
+    }
+}
 
+@media (min-width: 992px) {
+    .gallery-grid {
+        padding: 0 6rem;
+    }
+}
+
+.project-image-card {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #e9ecef;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.10);
+}
+
+.project-image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.project-image-card:hover img {
+    transform: scale(1.05);
+}
 
 
 

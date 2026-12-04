@@ -206,50 +206,120 @@
 
 
     <section class="container-fluid projects-info p-4 p-lg-5">
-        <div class="col-sm-12 text-center content-center mb-4 mb-lg-5">
-            <button class="btn project-gallery-buttons mt-2 fw-normal ">All Galleries</button>
-            <button class="btn project-gallery-buttons mt-2 fw-normal  ">Roof Repair</button>
-            <button class="btn project-gallery-buttons mt-2 fw-normal  ">Roof Replacement</button>
-            <button class="btn project-gallery-buttons mt-2 fw-normal  ">Roof Leak Repair</button>
-            <button class="btn project-gallery-buttons mt-2 fw-normal  ">Roof Inspection</button>
-            <button class="btn project-gallery-buttons mt-2 fw-normal  ">Gutter Cleaning</button>
-            <button class="btn project-gallery-buttons mt-2 fw-normal  ">Roof Maintainance</button>
+        <div class="col-lg-12 text-center content-center mb-4 mb-lg-5 d-grid gap-2 d-md-block">
+            <button type="button" class="btn project-gallery-buttons fw-normal active" data-filter="all">All
+                Galleries</button>
+            <button type="button" class="btn project-gallery-buttons fw-normal" data-filter="roof-repair">Roof
+                Repair</button>
+            <button type="button" class="btn project-gallery-buttons fw-normal" data-filter="roof-replacement">Roof
+                Replacement</button>
+            <button type="button" class="btn project-gallery-buttons fw-normal" data-filter="roof-leak-repair">Roof Leak
+                Repair</button>
+            <button type="button" class="btn project-gallery-buttons fw-normal" data-filter="roof-inspection">Roof
+                Inspection</button>
+            <button type="button" class="btn project-gallery-buttons fw-normal" data-filter="gutter-cleaning">Gutter
+                Cleaning</button>
+            <button type="button" class="btn project-gallery-buttons fw-normal" data-filter="roof-maintenance">Roof
+                Maintenance</button>
         </div>
 
-        <div class="container-fluid row align-items-start g-4">
-            <!-- Image 1 -->
-            <div class="col-lg-3">
-                <div class="project-image-card">
-                    <img src="src/images/project-gallery-image1.jpg" alt="Project Image 1" class="img-fluid rounded">
+        <div class="gallery-grid">
+            <div class="row row-cols-2 row-cols-lg-4 g-2 g-lg-4" id="galleryGrid">
+
+                <!-- 1st Row -->
+                <div class="col gallery-item" data-category="roof-repair roof-leak-repair">
+                    <div class="project-image-card">
+                        <img src="src/images/project-roof-repair-1.jpg" alt="Roof repair project 1" class="img-fluid">
+                    </div>
                 </div>
+
+                <div class="col gallery-item" data-category="roof-repair">
+                    <div class="project-image-card">
+                        <img src="src/images/project-roof-repair-2.jpg" alt="Roof repair project 2" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="col gallery-item" data-category="roof-repair roof-maintenance">
+                    <div class="project-image-card">
+                        <img src="src/images/project-roof-repair-5.jpg" alt="Roof repair project 3" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="col gallery-item" data-category="gutter-cleaning roof-inspection roof-maintenance">
+                    <div class="project-image-card">
+                        <img src="src/images/project-gutter-cleaning-2.jpg" alt="Gutter cleaning project 2"
+                            class="img-fluid">
+                    </div>
+                </div>
+
+                <!-- 2nd Row -->
+                <div class="col gallery-item" data-category="roof-leak-repair roof-maintenance">
+                    <div class="project-image-card">
+                        <img src="src/images/project-roof-leak-repair-1.jpg" alt="Roof leak repair project 1"
+                            class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="col gallery-item" data-category="roof-replacement">
+                    <div class="project-image-card">
+                        <img src="src/images/project-roof-replacement-1.jpg" alt="Roof replacement project 1"
+                            class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="col gallery-item" data-category="roof-replacement">
+                    <div class="project-image-card">
+                        <img src="src/images/project-roof-replacement-2.jpg" alt="Roof replacement project 2"
+                            class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="col gallery-item" data-category="roof-repair roof-replacement">
+                    <div class="project-image-card">
+                        <img src="src/images/project-roof-replacement-3.jpg" alt="Roof replacement project 3"
+                            class="img-fluid">
+                    </div>
+                </div>
+
+                <!-- 3rd Row -->
+                <div class="col gallery-item" data-category="roof-replacement roof-leak-repair">
+                    <div class="project-image-card">
+                        <img src="src/images/project-roof-replacement-4.jpg" alt="Roof replacement project 4"
+                            class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="col gallery-item" data-category="roof-inspection">
+                    <div class="project-image-card">
+                        <img src="src/images/project-roof-inspection-1.jpg" alt="Roof inspection project 1"
+                            class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="col gallery-item" data-category="roof-inspection roof-maintenance">
+                    <div class="project-image-card">
+                        <img src="src/images/project-roof-inspection-2.jpg" alt="Roof inspection project 2"
+                            class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="col gallery-item" data-category="gutter-cleaning roof-maintenance">
+                    <div class="project-image-card">
+                        <img src="src/images/project-gutter-cleaning-1.jpg" alt="Gutter cleaning project 1"
+                            class="img-fluid">
+                    </div>
+                </div>
+
             </div>
 
-            <!-- Image 2 -->
-            <div class="col-lg-3">
-                <div class="project-image-card">
-                    <img src="src/images/project-gallery-image2.jpg" alt="Project Image 2" class="img-fluid rounded">
-                </div>
-            </div>
-
-            <!-- Image 3 -->
-            <div class="col-lg-3">
-                <div class="project-image-card">
-                    <img src="src/images/project-gallery-image3.jpg" alt="Project Image 3" class="img-fluid rounded">
-                </div>
-            </div>
-            <!-- Image 4 -->
-            <div class="col-lg-3">
-                <div class="project-image-card">
-                    <img src="src/images/project-gallery-image3.jpg" alt="Project Image 3" class="img-fluid rounded">
-                </div>
-            </div>
-            
+            <!-- Shown when a category has no images -->
+            <p id="galleryEmpty" class="text-center text-muted d-none mt-4">No images in this category yet.</p>
         </div>
-
     </section>
 
 
     <script src="dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts.js"></script>
 </body>
 
 </html>
