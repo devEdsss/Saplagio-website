@@ -865,20 +865,24 @@ input[type="tel"]:focus,
     border-color: var(--orange);
 }
 
+/* ===================== FAQ & TIPS PAGE ===================== */
 
+.hero--faq {
+    min-height: 60vh;
+    min-height: 60svh;
+}
 
+.hero--faq .hero__content {
+    padding-bottom: 3rem;
+}
 
-
-
-
-
-
-
-
-
-
-
-
+.faq__img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
 
 
 
