@@ -767,18 +767,74 @@ input[type="tel"]:focus,
 
 
 
+/* Testimonials & trust badges */
+.testimonials-section {
+    padding-block: 5rem;
+    background: #fff;
+    color: var(--navy);
+}
 
+.testimonial-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 0;
+    padding: 2rem 1.5rem;
+    background: #f8f9fa;
+    border-left: 4px solid var(--orange);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
 
+.testimonial-card__stars {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    letter-spacing: 0.2em;
+    color: var(--orange);
+}
 
+.testimonial-card__quote {
+    flex: 1;
+    margin: 0 0 1.5rem;
+    font-style: italic;
+    line-height: 1.6;
+}
 
+.testimonial-card__author {
+    display: flex;
+    flex-direction: column;
+}
 
+.testimonial-card__name {
+    font-weight: 700;
+}
 
+.testimonial-card__meta {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
 
+.trust-badges {
+    padding-top: 2rem;
+    border-top: 1.5px solid var(--orange);
+}
 
+.trust-badge__icon {
+    display: block;
+    width: 3rem;
+    height: 3rem;
+    margin: 0 auto 0.75rem;
+    fill: none;
+    stroke: var(--orange);
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
 
-
-
-
+.trust-badge__label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
 
 
 
