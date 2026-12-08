@@ -450,7 +450,21 @@ input[type="tel"]:focus,
 }
 
 .services-section {
-    margin: 5rem;
+    padding-block: clamp(2.5rem, 6vw, 5rem);   
+    background: #fff;
+}
+
+.services-card .figure {
+    display: block;
+    margin: 0 0 1rem;
+}
+
+
+.services-card .figure-img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin-bottom: 0;
 }
 
 .card {
@@ -465,7 +479,82 @@ input[type="tel"]:focus,
     0.3em 0.3em 1em rgba(0,0,0,0.3);
 }
 
+/* Repair services explained */
+.services-form {
+    scroll-margin-top: 1rem;
+}
 
+.repair-services {
+    padding-block: 5rem;
+    background: #f8f9fa;
+    color: var(--navy);
+}
+
+.repair-item {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: flex-start;
+    padding: 2rem 1.5rem;
+    margin-bottom: 1.5rem;
+    background: #fff;
+    border-left: 4px solid var(--orange);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.repair-item:hover {
+    transform: translateY(-3px);
+}
+
+@media (min-width: 768px) {
+    .repair-item {
+        flex-direction: row;
+        align-items: center;
+        gap: 1.75rem;
+    }
+}
+
+.repair-item__icon {
+    flex: 0 0 3rem;
+    width: 3rem;
+    height: 3rem;
+    fill: none;
+    stroke: var(--orange);
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.repair-item__body {
+    flex: 1;
+}
+
+.repair-item__body p {
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+.repair-item__signs {
+    font-size: 0.9rem;
+}
+
+.btn-get-quote {
+    flex-shrink: 0;
+    padding: 0.6rem 1.5rem;
+    font-weight: 600;
+    color: var(--orange);
+    background: transparent;
+    border: 3px solid var(--orange);
+    transition: all 0.4s ease-in-out;
+}
+
+.btn-get-quote:hover,
+.btn-get-quote:focus-visible {
+    color: #fff;
+    background: var(--orange);
+    border-color: var(--orange);
+}
 
 
 
