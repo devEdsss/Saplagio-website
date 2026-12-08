@@ -732,6 +732,39 @@ input[type="tel"]:focus,
 }
 
 
+/* Mission & values */
+.about-values {
+    padding-block: 5rem;
+    background: #f8f9fa;
+    color: var(--navy);
+}
+
+.value-card {
+    height: 100%;
+    padding: 2rem 1.5rem;
+    background: #fff;
+    border-top: 4px solid var(--orange);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+}
+
+.value-card__icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-bottom: 1rem;
+    fill: none;
+    stroke: var(--orange);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+
 
 
 
