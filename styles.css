@@ -885,7 +885,39 @@ input[type="tel"]:focus,
 }
 
 
+.faq-section {
+    padding-block: 5rem;
+    background: #fff;
+    color: var(--navy);
+}
 
+.faq-accordion .accordion-item {
+    border: 0;
+    border-left: 4px solid var(--orange);
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.faq-accordion .accordion-button {
+    font-weight: 600;
+    color: var(--navy);
+    background: #fff;
+    box-shadow: none;
+}
+
+.faq-accordion .accordion-button:not(.collapsed) {
+    color: var(--navy);
+    background: #fff3eb;
+}
+
+.faq-accordion .accordion-button:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 0.15rem rgba(255, 103, 0, 0.4);
+}
+
+.faq-accordion .accordion-body {
+    line-height: 1.6;
+}
 
 
 /* ===================== FOOTER ===================== */
