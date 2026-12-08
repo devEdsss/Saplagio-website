@@ -710,7 +710,26 @@ input[type="tel"]:focus,
     text-transform: uppercase;
 }
 
+/* Stats strip */
+.about-stats {
+    background: var(--navy);
+    color: #fff;
+    padding-block: 3rem;
+}
 
+.about-stats__number {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 800;
+    color: var(--orange);
+    line-height: 1;
+}
+
+.about-stats__label {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
 
 
 
