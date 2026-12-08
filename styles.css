@@ -1045,6 +1045,34 @@ input[type="tel"]:focus,
     background: var(--orange);
 }
 
+
+
+
+
+
+
+/* ===================== CONTACT PAGE ===================== */
+
+.hero--contact {
+    min-height: 60vh;
+    min-height: 60svh;
+}
+
+.hero--contact .hero__content {
+    padding-bottom: 3rem;
+}
+
+.contact__img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
 /* ===================== FOOTER ===================== */
 .site-footer {
     background: var(--navy);
