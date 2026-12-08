@@ -920,6 +920,42 @@ input[type="tel"]:focus,
 }
 
 
+/* Leak guide */
+.leak-section {
+    padding-block: 5rem;
+    background: #fff;
+    color: var(--navy);
+}
+
+.leak-note {
+    margin-top: 1.5rem;
+    padding: 1rem 1.25rem;
+    background: #fff3eb;
+    border-left: 4px solid var(--orange);
+}
+
+.leak-step {
+    display: flex;
+    gap: 1.25rem;
+    align-items: flex-start;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1rem;
+    background: #f8f9fa;
+    border-left: 4px solid var(--orange);
+}
+
+.leak-step__number {
+    flex: 0 0 2.5rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    color: #fff;
+    background: var(--orange);
+}
+
 /* ===================== FOOTER ===================== */
 .site-footer {
     background: var(--navy);
