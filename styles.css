@@ -1,13 +1,12 @@
+
 /* ===================== HOME PAGE ===================== */
-
-
 
 
 /* ===================== FONT ===================== */
 @font-face {
     font-family: 'Montserrat';
     src: url('fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
-    font-weight: 100 900;   
+    font-weight: 100 900;
     font-style: normal;
     font-display: swap;
 }
@@ -22,7 +21,7 @@
     /* Black cover over the hero image */
     --overlay-opacity: 0.55;
 
- 
+
     --hero-focus: center bottom;
 }
 
@@ -45,7 +44,7 @@ video {
     min-height: 100svh;
     color: #fff;
     overflow: hidden;
-    background: var(--navy);  
+    background: var(--navy);
 }
 
 
@@ -169,6 +168,17 @@ video {
     display: block;
 }
 
+/* orange highlight word inside a heading */
+.text-orange {
+    color: var(--orange);
+}
+
+/* big orange title inside every page hero */
+.page-title {
+    font-weight: 800;
+    color: var(--orange);
+}
+
 /* tagline under the headline */
 .hero__tagline {
     max-width: 32rem;
@@ -216,15 +226,16 @@ video {
 
 }
 
-/* ===================== BENIFITS SERVICES ===================== */
-.benifits-services {
+/* ===================== BENEFITS SERVICES ===================== */
+.benefits-services {
     padding-block: 5rem;
     background: var(--navy);
     color: var(--navy);
 }
 
-.benifits-title h1 {
+.benefits-title h2 {
     font-size: clamp(1.5rem, 4vw, 2.25rem);
+    font-weight: 800;
 }
 
 .stat-number {
@@ -233,6 +244,9 @@ video {
     font-size: clamp(1.75rem, 5vw, 2.25rem);
 }
 
+.stat-label {
+    color: #fff;
+}
 
 
 /* ===================== WHY CHOOSE US ===================== */
@@ -257,11 +271,26 @@ video {
     padding-left: 1.25rem;
 }
 
+/* navy heading used on white sections */
+.title-navy {
+    font-weight: 800;
+    color: var(--navy);
+}
+
+.why-choose-us-title {
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.why-choose-us-short-desc {
+    color: #686868;
+}
+
 
 /* ===================== SERVICES WE OFFER ===================== */
 
 .services-we-offer {
-    padding-block: 5rem; 
+    padding-block: 5rem;
     background-color:var(--navy);
 }
 
