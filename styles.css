@@ -1096,6 +1096,48 @@ input[type="tel"]:focus,
     color: var(--navy);
 }
 
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 0.1rem var(--orange);
+}
+
+.contact-form .form-floating > .form-control:focus ~ label,
+.contact-form .form-floating > .form-select:focus ~ label {
+    color: var(--orange);
+}
+
+.contact-address {
+    font-style: normal;
+    line-height: 1.7;
+}
+
+.map-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    color: #6b7280;
+    background: #e9ecef;
+    border-left: 4px solid var(--orange);
+}
+
+.contact-main iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border: 0;
+}
+
+.map-img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-left: 4px solid var(--orange);
+}
+
 
 
 

@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Contact Straturoof to request a roof inspection. Phone, email, opening hours and location.">
+    <meta name="description"
+        content="Contact Straturoof to request a roof inspection. Phone, email, opening hours and location.">
     <title>Straturoof | Contact</title>
     <link rel="icon" type="image/x-icon" href="src/images/logo.webp">
 
@@ -49,7 +50,8 @@
                             <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
                             <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
                             <li class="nav-item"><a class="nav-link" href="faq.html">FAQ &amp; Tips</a></li>
-                            <li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li>
+                            <li class="nav-item"><a class="nav-link active" href="contact.html"
+                                    aria-current="page">Contact</a></li>
                         </ul>
                     </div>
                 </div>
@@ -75,7 +77,10 @@
             <div class="row g-4">
                 <div class="col-12 col-sm-6 col-lg-3">
                     <div class="value-card contact-card">
-                        <svg class="contact-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" /></svg>
+                        <svg class="contact-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
+                        </svg>
                         <h3 class="h5 fw-bold">Call us</h3>
                         <p class="contact-card__main mb-1"><a href="tel:+630000000000">+63 234 442 1234</a></p>
                         <p class="contact-card__sub mb-0">For urgent leaks, calling is fastest.</p>
@@ -83,15 +88,20 @@
                 </div>
                 <div class="col-12 col-sm-6 col-lg-3">
                     <div class="value-card contact-card">
-                        <svg class="contact-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7" /></svg>
+                        <svg class="contact-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 6h18v12H3zM3 7l9 7 9-7" />
+                        </svg>
                         <h3 class="h5 fw-bold">Email us</h3>
-                        <p class="contact-card__main mb-1"><a href="mailto:edselrapha@gmail.com">edselrapha@gmail.com</a></p>
+                        <p class="contact-card__main mb-1"><a
+                                href="mailto:edselrapha@gmail.com">edselrapha@gmail.com</a></p>
                         <p class="contact-card__sub mb-0">We reply to every message.</p>
                     </div>
                 </div>
                 <div class="col-12 col-sm-6 col-lg-3">
                     <div class="value-card contact-card">
-                        <svg class="contact-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2" /></svg>
+                        <svg class="contact-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2" />
+                        </svg>
                         <h3 class="h5 fw-bold">Opening hours</h3>
                         <p class="contact-card__main mb-1">Mon&ndash;Sat, 8:00 AM &ndash; 5:00 PM</p>
                         <p class="contact-card__sub mb-0">Closed on Sundays.</p>
@@ -99,7 +109,10 @@
                 </div>
                 <div class="col-12 col-sm-6 col-lg-3">
                     <div class="value-card contact-card">
-                        <svg class="contact-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z" /></svg>
+                        <svg class="contact-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z" />
+                        </svg>
                         <h3 class="h5 fw-bold">Visit us</h3>
                         <p class="contact-card__main mb-1">Valencia City, Bukidnon</p>
                         <p class="contact-card__sub mb-0">Please call before visiting.</p>
@@ -109,7 +122,130 @@
         </div>
     </section>
 
-    
+
+    <section class="contact-main">
+        <div class="container px-4 px-md-5">
+            <div class="row g-5">
+
+                <!-- Form -->
+                <div class="col-12 col-lg-7">
+                    <p class="section-eyebrow">Free inspection</p>
+                    <h2 class="fw-bold mb-2">Request a Roof Inspection</h2>
+                    <p class="mb-4" style="color: #686868;">Fill in the form and we will contact you to confirm a
+                        time. Fields marked with * are required.</p>
+
+
+                    <form id="inspectionForm" class="contact-form needs-validation" novalidate action="#" method="POST">
+                        <div class="row g-3">
+                            <div class="col-12 col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control rounded-0" id="c-name" name="name"
+                                        placeholder="Full name" autocomplete="name" required>
+                                    <label for="c-name">Full name *</label>
+                                    <div class="invalid-feedback">Please enter your name.</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <div class="form-floating">
+                                    <input type="tel" class="form-control rounded-0" id="c-phone" name="phone"
+                                        placeholder="Phone number" autocomplete="tel" required>
+                                    <label for="c-phone">Phone number *</label>
+                                    <div class="invalid-feedback">Please enter a phone number.</div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <input type="email" class="form-control rounded-0" id="c-email" name="email"
+                                        placeholder="Email address" autocomplete="email" required>
+                                    <label for="c-email">Email address *</label>
+                                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <div class="form-floating">
+                                    <select class="form-select rounded-0" id="c-property" name="property_type" required>
+                                        <option value="" selected disabled>Choose...</option>
+                                        <option>House</option>
+                                        <option>Townhouse</option>
+                                        <option>Apartment</option>
+                                        <option>Commercial Building</option>
+                                        <option>Warehouse / Industrial</option>
+                                        <option>School / Church</option>
+                                    </select>
+                                    <label for="c-property">Property type *</label>
+                                    <div class="invalid-feedback">Please choose a property type.</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <div class="form-floating">
+                                    <select class="form-select rounded-0" id="c-urgency" name="urgency" required>
+                                        <option value="" selected disabled>Choose...</option>
+                                        <option>Emergency (active leak)</option>
+                                        <option>Within a week</option>
+                                        <option>Within a month</option>
+                                        <option>Flexible / just planning</option>
+                                    </select>
+                                    <label for="c-urgency">How urgent is it? *</label>
+                                    <div class="invalid-feedback">Please tell us how urgent it is.</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-8">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control rounded-0" id="c-address" name="address"
+                                        placeholder="Property address" autocomplete="street-address" required>
+                                    <label for="c-address">Property address *</label>
+                                    <div class="invalid-feedback">Please enter the property address.</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="form-floating">
+                                    <input type="date" class="form-control rounded-0" id="c-date" name="preferred_date"
+                                        placeholder="Preferred date">
+                                    <label for="c-date">Preferred date</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <textarea class="form-control rounded-0" id="c-message" name="message"
+                                        placeholder="Tell us about the problem" style="height: 9rem;"></textarea>
+                                    <label for="c-message">Tell us about the problem (optional)</label>
+                                </div>
+                            </div>
+                            <div class="col-12 d-grid d-sm-flex justify-content-sm-end">
+                                <button class="btn btn-lg btn-contact-us-now rounded-0" type="submit">
+                                    Request Inspection
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Location -->
+                <div class="col-12 col-lg-5">
+                    <p class="section-eyebrow">Find us</p>
+                    <h2 class="fw-bold mb-3">Our Location</h2>
+                    <address class="contact-address">
+                        Valencia City, Bukidnon<br>
+                        Mon&ndash;Sat, 8:00 AM &ndash; 5:00 PM
+                    </address>
+
+                    
+                    <a href="https://www.google.com/maps/search/?api=1&query=Valencia+City+Bukidnon" target="_blank"
+                        rel="noopener">
+                        <img src="src/images/location.png" alt="Map showing our location in Valencia City, Bukidnon"
+                            class="map-img" loading="lazy">
+                    </a>
+
+                    <div class="leak-note mt-4">
+                        <strong>Active leak?</strong> Please call us on
+                        <a href="tel:+630000000000">+63 234 442 1234</a> instead of waiting for a reply by email.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
 
     <script src="dist/js/bootstrap.bundle.min.js"></script>
 </body>
