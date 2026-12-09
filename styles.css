@@ -461,7 +461,7 @@ video {
 }
 
 .hero--services .hero__content {
-    padding-bottom: 1rem;  
+    padding-bottom: 1rem;
 }
 
 .services__img {
@@ -480,11 +480,13 @@ video {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     height: 100%;
     padding-bottom: 3rem;
+    scroll-margin-top: 1rem;
 }
 
 .form-floating {
     color: var(--navy);
 }
+
 .form-floating > .form-control:focus ~ label,
 .form-floating > .form-select:focus ~ label {
     color: var(--orange);
@@ -512,7 +514,7 @@ input[type="tel"]:focus,
 }
 
 .services-section {
-    padding-block: clamp(2.5rem, 6vw, 5rem);   
+    padding-block: clamp(2.5rem, 6vw, 5rem);
     background: #fff;
 }
 
@@ -541,15 +543,20 @@ input[type="tel"]:focus,
     0.3em 0.3em 1em rgba(0,0,0,0.3);
 }
 
-/* Repair services explained */
-.services-form {
-    scroll-margin-top: 1rem;
-}
 
 .repair-services {
     padding-block: 5rem;
     background: #f8f9fa;
     color: var(--navy);
+}
+
+.repair-services__title {
+    font-weight: 800;
+    color: var(--navy);
+}
+
+.repair-services__intro {
+    color: #686868;
 }
 
 .repair-item {
