@@ -829,7 +829,7 @@ input[type="tel"]:focus,
 }
 
 .hero--about-us .hero__content {
-    padding-bottom: 10rem;  
+    padding-bottom: 10rem;
 }
 
 .about_us__img {
@@ -865,6 +865,10 @@ input[type="tel"]:focus,
     font-weight: 600;
     color: var(--orange);
     text-transform: uppercase;
+}
+
+.section-intro {
+    max-width: 40rem;
 }
 
 /* Stats strip */
@@ -919,9 +923,6 @@ input[type="tel"]:focus,
     stroke-linecap: round;
     stroke-linejoin: round;
 }
-
-
-
 
 
 /* Testimonials & trust badges */
