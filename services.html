@@ -281,94 +281,125 @@
     </section>
 
 
+
+
     <!-- ===================== REPAIR SERVICES EXPLAINED ===================== -->
+    <!-- ===================== SERVICES EXPLAINED ===================== -->
     <section class="repair-services" aria-labelledby="repair-services-title">
         <div class="container-xl px-4 px-md-5">
-            <p class="section-eyebrow text-center">Repair services</p>
-            <h2 id="repair-services-title" class="h1 text-center" style="font-weight: 800; color: var(--navy);">
-                Our Repair Services Explained
+            <p class="section-eyebrow text-center">Our services</p>
+            <h2 id="repair-services-title" class="h1 text-center repair-services__title">
+                Our Services Explained
             </h2>
-            <p class="text-center mb-5" style="color: #686868;">
-                Not sure what your roof needs? Here is what each repair means in plain language.
+            <p class="text-center mb-5 repair-services__intro">
+                Not sure what your roof needs? Here is what each service means in plain language.
             </p>
 
             <div class="repair-list">
+                <!-- 1. Roof Repair -->
+                <article class="repair-item">
+                    <svg class="repair-item__icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.3-.6-.6-2.3z" />
+                    </svg>
+                    <div class="repair-item__body">
+                        <h3 class="h4 fw-bold">Roof Repair</h3>
+                        <p>Roofing sheets and shingles crack, curl, rust or blow away over time. We replace only the
+                            damaged pieces with matching new ones, so water can't get through and you don't pay for a
+                            full re-roof you don't need.</p>
+                        <p class="repair-item__signs mb-0"><strong>Signs you may need it:</strong> Missing, cracked,
+                            curling or rusted pieces, or daylight showing through.</p>
+                    </div>
+                    <a href="contact.html" class="btn btn-get-quote rounded-0" data-service="Roof Repair"
+                        aria-label="Get a quote for Roof Repair">Get a Quote</a>
+                </article>
+
+                <!-- 2. Roof Replacement -->
+                <article class="repair-item">
+                    <svg class="repair-item__icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 11l9-8 9 8M5 10v10h14V10" />
+                    </svg>
+                    <div class="repair-item__body">
+                        <h3 class="h4 fw-bold">Roof Replacement</h3>
+                        <p>When a roof is too old or too damaged to patch, a full replacement is the safer and more
+                            economical choice. We remove the old roofing, check the structure underneath, and install
+                            new
+                            materials backed by a warranty.</p>
+                        <p class="repair-item__signs mb-0"><strong>Signs you may need it:</strong> A roof past 20 years
+                            old, widespread damage, sagging areas, or repairs that keep failing.</p>
+                    </div>
+                    <a href="contact.html" class="btn btn-get-quote rounded-0" data-service="Roof Replacement"
+                        aria-label="Get a quote for Roof Replacement">Get a Quote</a>
+                </article>
+
+                <!-- 3. Roof Leak Repair -->
                 <article class="repair-item">
                     <svg class="repair-item__icon" viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z" />
                     </svg>
                     <div class="repair-item__body">
-                        <h3 class="h4 fw-bold">Leak Repair</h3>
+                        <h3 class="h4 fw-bold">Roof Leak Repair</h3>
                         <p>A leak happens when water finds a way past your roof. The drip you see inside is often far
                             from the real entry point, so we trace it back to the source and seal it properly so it
                             doesn't return.</p>
                         <p class="repair-item__signs mb-0"><strong>Signs you may need it:</strong> Ceiling stains, drips
                             during rain, a damp or musty smell in the attic.</p>
                     </div>
-                    <a href="#get-a-quote" class="btn btn-get-quote rounded-0" data-service="Roof Leak Repair"
-                        aria-label="Get a quote for Leak Repair">Get a Quote</a>
+                    <a href="contact.html" class="btn btn-get-quote rounded-0" data-service="Roof Leak Repair"
+                        aria-label="Get a quote for Roof Leak Repair">Get a Quote</a>
                 </article>
+
+                <!-- 4. Roof Inspection -->
                 <article class="repair-item">
                     <svg class="repair-item__icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M3 6h18M3 12h18M3 18h18M8 6v6M16 12v6" />
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="M21 21l-5-5" />
                     </svg>
                     <div class="repair-item__body">
-                        <h3 class="h4 fw-bold">Sheet / Shingle Replacement</h3>
-                        <p>Over time, roofing sheets and shingles crack, curl, rust or blow away. We replace only the
-                            damaged pieces with matching new ones, so water can't get through and you don't pay for a
-                            full re-roof you don't need.</p>
-                        <p class="repair-item__signs mb-0"><strong>Signs you may need it:</strong> Missing, cracked,
-                            curling or rusted pieces, or daylight showing through.</p>
+                        <h3 class="h4 fw-bold">Roof Inspection</h3>
+                        <p>A roof inspection is a thorough check of your roofing, flashing, gutters and attic. We find
+                            small problems early, explain what we found in plain language, and give you a clear
+                            recommendation before they turn into costly repairs.</p>
+                        <p class="repair-item__signs mb-0"><strong>Signs you may need it:</strong> After a storm, before
+                            buying or selling a home, or if it has been years since the last check.</p>
                     </div>
-                    <a href="#get-a-quote" class="btn btn-get-quote rounded-0"
-                        data-service="Sheet / Shingle Replacement"
-                        aria-label="Get a quote for Sheet / Shingle Replacement">Get a Quote</a>
+                    <a href="contact.html" class="btn btn-get-quote rounded-0" data-service="Roof Inspection"
+                        aria-label="Get a quote for Roof Inspection">Get a Quote</a>
                 </article>
-                <article class="repair-item">
-                    <svg class="repair-item__icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M4 4v16h16M8 8v8h8" />
-                    </svg>
-                    <div class="repair-item__body">
-                        <h3 class="h4 fw-bold">Flashing Repair</h3>
-                        <p>Flashing is the thin metal strip that seals the joints where your roof meets a chimney, wall,
-                            vent or skylight. When it lifts, rusts or cracks, water slips in. We repair or replace it
-                            and reseal the edges.</p>
-                        <p class="repair-item__signs mb-0"><strong>Signs you may need it:</strong> Leaks near chimneys,
-                            walls or vents, visible gaps, rust, or cracked sealant.</p>
-                    </div>
-                    <a href="#get-a-quote" class="btn btn-get-quote rounded-0" data-service="Flashing Repair"
-                        aria-label="Get a quote for Flashing Repair">Get a Quote</a>
-                </article>
+
+                <!-- 5. Gutter Cleaning -->
                 <article class="repair-item">
                     <svg class="repair-item__icon" viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M3 8h18v4H3zM7 12v4M12 12v6M17 12v4" />
                     </svg>
                     <div class="repair-item__body">
-                        <h3 class="h4 fw-bold">Gutters</h3>
+                        <h3 class="h4 fw-bold">Gutter Cleaning</h3>
                         <p>Gutters carry rainwater off your roof. When they clog, sag or leak, water backs up and
-                            damages roof edges, walls and foundations. We clean, repair and re-align them so water flows
-                            away from your home.</p>
+                            damages
+                            roof edges, walls and foundations. We clear debris and check alignment so water flows away
+                            from your home.</p>
                         <p class="repair-item__signs mb-0"><strong>Signs you may need it:</strong> Overflow in the rain,
                             sagging gutters, water stains on walls, plants growing in the gutter.</p>
                     </div>
-                    <a href="#get-a-quote" class="btn btn-get-quote rounded-0" data-service="Roof Gutter Cleaning"
-                        aria-label="Get a quote for Gutters">Get a Quote</a>
+                    <a href="contact.html" class="btn btn-get-quote rounded-0" data-service="Roof Gutter Cleaning"
+                        aria-label="Get a quote for Gutter Cleaning">Get a Quote</a>
                 </article>
+
+                <!-- 6. Roof Maintenance -->
                 <article class="repair-item">
                     <svg class="repair-item__icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path
-                            d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6zM12 9s2.5 2.8 2.5 4.6a2.5 2.5 0 0 1-5 0C9.5 11.8 12 9 12 9z" />
+                        <path d="M5 4h14v16H5zM5 9h14M9 2v4M15 2v4" />
                     </svg>
                     <div class="repair-item__body">
-                        <h3 class="h4 fw-bold">Waterproofing</h3>
-                        <p>A waterproof coating or membrane adds a protective layer that keeps water out. It suits flat
-                            roofs and older roofs with small cracks, and can help extend the life of your roof at a
-                            lower cost than replacing it.</p>
-                        <p class="repair-item__signs mb-0"><strong>Signs you may need it:</strong> Pooling water,
-                            hairline cracks, a worn or faded surface, repeated small leaks.</p>
+                        <h3 class="h4 fw-bold">Roof Maintenance</h3>
+                        <p>Regular upkeep is the cheapest way to protect your roof. On a scheduled visit we clean,
+                            tighten, reseal and touch up small problem spots, which helps extend the life of your roof
+                            and avoids surprise repair bills.</p>
+                        <p class="repair-item__signs mb-0"><strong>Signs you may need it:</strong> Moss or dirt
+                            build-up, a faded surface, loose fasteners, or no service in the past year.</p>
                     </div>
-                    <a href="#get-a-quote" class="btn btn-get-quote rounded-0" data-service="Waterproofing"
-                        aria-label="Get a quote for Waterproofing">Get a Quote</a>
+                    <a href="contact.html" class="btn btn-get-quote rounded-0" data-service="Roof Maintenance"
+                        aria-label="Get a quote for Roof Maintenance">Get a Quote</a>
                 </article>
             </div>
         </div>
@@ -377,12 +408,10 @@
 
 
     <!-- ===================== FOOTER ===================== -->
-    <footer class="site-footer">
-        <div class="container-fluid px-4 px-md-5">
-            <div class="row gy-4 py-5">
-
-                <!-- Brand + short description -->
-                <div class="col-12 col-md-5 col-lg-4">
+    <footer class="site-footer pt-5">
+        <div class="container px-4 px-md-5">
+            <div class="row g-4 pb-4">
+                <div class="col-12 col-md-5">
                     <a href="index.html" class="brand" aria-label="Straturoof home">
                         <svg class="brand__icon" viewBox="0 0 72 48" aria-hidden="true">
                             <path d="M4 44 L36 10 L68 44" />
@@ -390,13 +419,11 @@
                         </svg>
                         <span class="brand__text">STRATUROOF</span>
                     </a>
-                    <p class="footer-blurb">Professional roof repair and protection you can trust.</p>
+                    <p class="footer-blurb">Professional roof repair and protection services you can trust.</p>
                 </div>
-
-                <!-- Quick links -->
-                <div class="col-6 col-md-3 col-lg-2 offset-lg-2">
-                    <h2 class="footer-heading">Quick links</h2>
-                    <ul class="list-unstyled footer-links">
+                <div class="col-6 col-md-3 offset-md-1">
+                    <h3 class="footer-heading">Quick links</h3>
+                    <ul class="footer-links list-unstyled">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="services.html">Services</a></li>
                         <li><a href="projects.html">Projects</a></li>
@@ -405,30 +432,19 @@
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
-
-                <!-- Contact  -->
-                <div class="col-6 col-md-4 col-lg-4">
-                    <h2 class="footer-heading">Contact us</h2>
-                    <ul class="list-unstyled footer-links">
-                        <li><a href="tel:+630000000000">+63 000 000 0000</a></li>
-                        <li><a href="mailto:info@straturoof.com">edselrapha@gmail.com</a></li>
-                        <li>Street address, City, Province</li>
+                <div class="col-6 col-md-3">
+                    <h3 class="footer-heading">Contact us</h3>
+                    <ul class="footer-links list-unstyled">
+                        <li>+63 000 000 0000</li>
+                        <li>edselrapha@gmail.com</li>
+                        <li>Valencia City, Bukidnon</li>
                         <li>Mon&ndash;Sat, 8:00 AM &ndash; 5:00 PM</li>
                     </ul>
                 </div>
-
             </div>
-        </div>
-
-        <!-- Bottom bar -->
-        <div class="footer-bottom">
-            <div class="container-fluid px-4 px-md-5 d-flex flex-column flex-md-row justify-content-between gap-2">
+            <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
                 <span>&copy; 2026 Edsel Rapha L. Saplagio. All rights reserved.</span>
-                <span>
-                    <a href="#">Privacy Policy</a>
-                    <span class="mx-2" aria-hidden="true">|</span>
-                    <a href="#">Terms of Service</a>
-                </span>
+                <span><a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms of Service</a></span>
             </div>
         </div>
     </footer>
